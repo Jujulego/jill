@@ -831,7 +831,7 @@ __metadata:
     memfs: "npm:4.80.1"
     moo: "npm:0.5.3"
     normalize-package-data: "npm:9.0.0"
-    path-scurry: "npm:3.0.1"
+    path-scurry: "npm:3.0.3"
     pretty-ms: "npm:10.0.0"
     react: "npm:19.3.1"
     rollup: "npm:4.68.9"
@@ -5260,13 +5260,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"path-scurry@npm:3.0.1, path-scurry@npm:^3.0.0":
-  version: 3.0.1
-  resolution: "path-scurry@npm:3.0.1"
+"path-scurry@npm:3.0.3, path-scurry@npm:^3.0.0":
+  version: 3.0.3
+  resolution: "path-scurry@npm:3.0.3"
   dependencies:
     lru-cache: "npm:^11.0.0"
     minipass: "npm:^7.1.2"
-  checksum: 10/14510dde3d6e2ca7aed195457f48c4ca9c2d819521a45fc16d4a53f4f34959733972a949c3d36689a66e1bc71004548d0eb62d590f1cc24f90dab4fc874040ec
+  checksum: 10/abbed2962f9e3e666c644d8b23d8250bd6a29140e55236f126f95c1d193bab5f949b1bb910712c4cec57ae4d438af7e66daacb119af297f00e44b9e5d77bb6b2
   languageName: node
   linkType: hard
 
