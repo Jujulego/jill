@@ -78,7 +78,7 @@
     "memfs": "4.80.1",
     "moo": "0.5.3",
     "normalize-package-data": "9.0.0",
-    "path-scurry": "3.0.0",
+    "path-scurry": "3.0.1",
     "pretty-ms": "10.0.0",
     "react": "19.3.1",
     "rollup": "4.68.9",
