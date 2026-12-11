@@ -795,7 +795,7 @@ __metadata:
     "@kyrielle/logger": "npm:2.0.0"
     "@kyrielle/workload": "npm:1.0.0"
     "@microsoft/eslint-formatter-sarif": "npm:3.1.0"
-    "@rollup/plugin-commonjs": "npm:29.0.3"
+    "@rollup/plugin-commonjs": "npm:29.1.0"
     "@rollup/plugin-json": "npm:6.1.0"
     "@rollup/plugin-node-resolve": "npm:16.0.3"
     "@rollup/plugin-replace": "npm:6.0.3"
@@ -1345,11 +1345,11 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/plugin-commonjs@npm:29.0.3":
-  version: 29.0.3
-  resolution: "@rollup/plugin-commonjs@npm:29.0.3"
+"@rollup/plugin-commonjs@npm:29.1.0":
+  version: 29.1.0
+  resolution: "@rollup/plugin-commonjs@npm:29.1.0"
   dependencies:
-    "@rollup/pluginutils": "npm:^5.0.1"
+    "@rollup/pluginutils": "npm:^5.6.0"
     commondir: "npm:^1.0.1"
     estree-walker: "npm:^2.0.2"
     fdir: "npm:^6.2.0"
@@ -1357,11 +1357,11 @@ __metadata:
     magic-string: "npm:^0.30.3"
     picomatch: "npm:^4.0.2"
   peerDependencies:
-    rollup: ^2.68.0||^3.0.0||^4.0.0
+    rollup: ^2.68.0||^3.0.0||^4.0.0||^5.0.0
   peerDependenciesMeta:
     rollup:
       optional: true
-  checksum: 10/2331da36b60350f2c99e6deb175d8112e5986e8c48571d29b8f4c9aa20a228abf11142b6bd5facf708e5ee0f1284d01ac869283ebffe25e5e9b834caf985fb11
+  checksum: 10/3e03cb2ef6caa4b77df41865868e01da0cf3173d5a6c5c4be76bde674ef8107273ae958f797e6ee25137172c5a981e1887bc0f2e7e63ba403a2c341f2072f411
   languageName: node
   linkType: hard
 
@@ -1412,19 +1412,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@rollup/pluginutils@npm:^5.0.1, @rollup/pluginutils@npm:^5.1.0":
-  version: 5.5.1
-  resolution: "@rollup/pluginutils@npm:5.5.1"
+"@rollup/pluginutils@npm:^5.0.1, @rollup/pluginutils@npm:^5.1.0, @rollup/pluginutils@npm:^5.6.0":
+  version: 5.6.0
+  resolution: "@rollup/pluginutils@npm:5.6.0"
   dependencies:
     "@types/estree": "npm:^1.0.0"
     estree-walker: "npm:^2.0.2"
     picomatch: "npm:^4.0.2"
   peerDependencies:
-    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0
+    rollup: ^1.20.0||^2.0.0||^3.0.0||^4.0.0||^5.0.0
   peerDependenciesMeta:
     rollup:
       optional: true
-  checksum: 10/a2f8ae672f7c155966a34d813a15906c5c2e78adf062048364c2859aad1db58c515f5ad6baf88bbe6ca62a1516cc19d87fcf15e7951cbdbbaffac434d2ecbd2d
+  checksum: 10/15ec1c1317620aa8bdf22b97ad5dae94e7177cf7664758c475c212645bd24a002515ba58e4cbe9934cbf1255c2c5720c0e3af871fd228e0d9d664b706a4285b3
   languageName: node
   linkType: hard
 
